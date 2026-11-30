@@ -1,0 +1,7 @@
+{
+  "clientId": "Ov23lihyNESYUP2gocCd",
+  "oauthBaseUrl": "https://github.com",
+  "defaultScopes": "repo read:org",
+  "setupGuideUrl": "https://github.com/settings/developers",
+  "notes": "Set clientId to your public GitHub OAuth App Client ID (with Device Flow enabled; no client_secret is needed). Users authorize once in browser and credentials persist encrypted locally."
+}

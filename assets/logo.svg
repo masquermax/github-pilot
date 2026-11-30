@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="GitHub Pilot logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="28" y1="28" x2="228" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="64" y1="64" x2="196" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <!-- Safe 11% outer padding for Antigravity icon frame -->
+  <rect x="28" y="28" width="200" height="200" rx="44" fill="url(#bgGrad)" stroke="#334155" stroke-width="4"/>
+  <!-- Main trunk vertical git branch -->
+  <line x1="92" y1="78" x2="92" y2="178" stroke="#F8FAFC" stroke-width="12" stroke-linecap="round"/>
+  <!-- Feature branch curve merging cleanly -->
+  <path d="M 92 162 C 92 128, 162 134, 162 102" fill="none" stroke="url(#accentGrad)" stroke-width="12" stroke-linecap="round"/>
+  <!-- Commit nodes -->
+  <circle cx="92" cy="78" r="14" fill="#0F172A" stroke="#F8FAFC" stroke-width="8"/>
+  <circle cx="92" cy="178" r="14" fill="#0F172A" stroke="#F8FAFC" stroke-width="8"/>
+  <circle cx="162" cy="96" r="16" fill="#0F172A" stroke="url(#accentGrad)" stroke-width="8"/>
+  <!-- Verified pilot checkmark badge -->
+  <circle cx="176" cy="174" r="24" fill="#10B981" stroke="#0F172A" stroke-width="6"/>
+  <path d="M 166 174 L 173 181 L 188 166" fill="none" stroke="#0F172A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

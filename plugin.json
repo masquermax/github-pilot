@@ -1,0 +1,15 @@
+{
+  "name": "github-pilot",
+  "displayName": "GitHub Pilot",
+  "version": "1.0.0",
+  "description": "Reliable GitHub read/write with persistent browser OAuth, verified atomic multi-file commits, safe branch deletion, and merged-branch cleanup.",
+  "author": "masquermax",
+  "homepage": "https://github.com/masquermax/github-pilot",
+  "repository": "https://github.com/masquermax/github-pilot",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Connect my GitHub account and list my recently updated repositories",
+    "Audit redundant or merged temporary branches in owner/repo before cleaning them up",
+    "Commit my updated files atomically to a feature branch and verify the remote HEAD SHA"
+  ]
+}

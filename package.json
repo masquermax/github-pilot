@@ -1,0 +1,15 @@
+{
+  "name": "github-pilot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency Antigravity plugin for reliable GitHub read/write, atomic verified commits, OAuth persistent auth, and safe branch cleanup.",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "test": "node tests/all.test.mjs && node tests/validate-plugin.mjs"
+  },
+  "license": "MIT"
+}
